@@ -1,0 +1,18 @@
+/* OpenTelemetry & Jaeger — optional Obsidian styling */
+:root{--otel-purple:#7657c8;--otel-blue:#2878c7;--otel-teal:#138b83;--otel-amber:#c58a18;--otel-red:#c34b4b;--otel-green:#2d966c;--otel-soft:rgba(118,87,200,.12)}
+.markdown-rendered h1{border-bottom:2px solid var(--interactive-accent);padding-bottom:.25em}
+.markdown-rendered h2{border-left:3px solid var(--otel-purple);padding-left:.5em}
+.markdown-rendered h3{border-left:2px solid var(--otel-teal);padding-left:.4em}
+.markdown-rendered table{border-collapse:collapse;font-size:.92em}
+.markdown-rendered thead th{background:var(--background-secondary);border-bottom:2px solid var(--interactive-accent)}
+.markdown-rendered tbody tr:nth-child(even){background:var(--background-primary-alt)}
+.markdown-rendered code:not(pre code){background:var(--otel-soft);padding:.1em .35em;border-radius:4px}
+.markdown-rendered pre{border-left:3px solid var(--otel-teal);border-radius:6px;padding:.85em 1em}
+.callout{border-radius:8px;margin-block:1em}
+.callout[data-callout=abstract],.callout[data-callout=info]{--callout-color:118,87,200}
+.callout[data-callout=example]{--callout-color:19,139,131}
+.callout[data-callout=tip]{--callout-color:45,150,108}
+.callout[data-callout=warning]{--callout-color:197,138,24}
+.callout[data-callout=danger]{--callout-color:195,75,75}
+.callout[data-callout=quote]{--callout-color:40,120,199}
+@media print{.markdown-rendered pre,.markdown-rendered table{page-break-inside:avoid}}
